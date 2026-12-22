@@ -8,7 +8,7 @@
     <title>Yasunori Akagi</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://theory-and-me.github.io/styles.css">
+    <link rel="stylesheet" href="styles.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" rel="stylesheet">
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-T3J5KWYZ0R"></script>
@@ -33,6 +33,9 @@
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
                 <ul class="nav navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#research">研究テーマ</a>
+                    </li>
                     <li class="nav-item">
                         <a class="nav-link active" href="#publication">論文リスト</a>
                     </li>
@@ -74,12 +77,94 @@
         <p>
             <a href="https://www.rd.ntt/e/hil/" target="_blank" rel="noopener noreferrer">NTT人間情報研究所</a> の准特別研究員です．
         </p>
-        <p>
-            <b>数理モデリング，数理最適化，データマイニング</b>などに興味があります．
+        <p class="research-summary">
+            <b>数理モデリングと数理最適化</b>の研究をしています．現実の複雑な問題の本質を捉えた数理モデルを構築すること，その数理的構造を活かして解析的な知見を得たり，効率的なアルゴリズムを設計したりすることに興味があります．特に，人間の行動や意思決定に関する問題に取り組んでいます．
         </p>
         <p>
             Contact: <i class="fa-solid fa-envelope"></i> oinori1197 at gmail.com
         </p>
+        <section id="research">
+            <h2>研究テーマ</h2>
+
+            <h3>時間割引と意思決定</h3>
+            <p>
+                時間割引を考慮した意思決定の数理モデリングと，行動変容を促すための介入の設計に取り組んでいます．特に，現在バイアスを持つ意思決定者の行動を解析的に理解することに興味があります．
+            </p>
+            <ul aria-label="代表論文" lang="en">
+                <li>
+                    <strong>AAAI 2026</strong>
+                    <a href="https://ojs.aaai.org/index.php/AAAI/article/view/38703"
+                        target="_blank" rel="noopener noreferrer">
+                        Delta Matters: An Analytically Tractable Model for β-δ Discounting Agents.
+                    </a>
+                </li>
+                <li>
+                    <strong>AAAI 2025 · Oral</strong>
+                    <a href="https://ojs.aaai.org/index.php/AAAI/article/view/33475"
+                        target="_blank" rel="noopener noreferrer">
+                        A Continuous-time Tractable Model for Present-biased Agents.
+                    </a>
+                </li>
+                <li>
+                    <strong>AAAI 2024 · Oral</strong>
+                    <a href="https://ojs.aaai.org/index.php/AAAI/article/view/28798"
+                        target="_blank" rel="noopener noreferrer">
+                        Analytically Tractable Models for Decision Making under Present Bias.
+                    </a>
+                </li>
+            </ul>
+
+            <h3>確率モデリングと人流解析</h3>
+            <p>
+                集計された観測データから個人や集団の行動を推定するための確率モデリングと，数理最適化の技術を活用した推論アルゴリズムの研究に取り組んでいます．特に，時空間人口統計データからの人流推定を研究してきました．
+            </p>
+            <ul aria-label="代表論文" lang="en">
+                <li>
+                    <strong>NeurIPS 2021</strong>
+                    <a href="https://proceedings.neurips.cc/paper/2021/hash/d827f12e35eae370ba9c65b7f6026695-Abstract.html"
+                        target="_blank" rel="noopener noreferrer">
+                        Non-approximate Inference for Collective Graphical Models on Path Graphs via Discrete Difference
+                        of Convex Algorithm.
+                    </a>
+                </li>
+                <li>
+                    <strong>IJCAI 2018</strong>
+                    <a href="https://www.ijcai.org/proceedings/2018/457"
+                        target="_blank" rel="noopener noreferrer">
+                        A Fast and Accurate Method for Estimating People Flow from Spatiotemporal Population Data.
+                    </a>
+                </li>
+            </ul>
+
+            <h3>最適輸送とマッチング</h3>
+            <p>
+                共同研究では，最適輸送とマッチングの問題にも取り組んでいます．最適輸送では巡回対称性を活かした効率的なアルゴリズムの設計に，マッチングでは個人の選好や行動を考慮した最適化に興味があります．
+            </p>
+            <ul aria-label="代表論文" lang="en">
+                <li>
+                    <strong>CVPR 2025 · Oral</strong>
+                    <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Takeda_Gromov-Wasserstein_Problem_with_Cyclic_Symmetry_CVPR_2025_paper.html"
+                        target="_blank" rel="noopener noreferrer">
+                        Gromov–Wasserstein Problem with Cyclic Symmetry.
+                    </a>
+                </li>
+                <li>
+                    <strong>AAAI 2024</strong>
+                    <a href="https://ojs.aaai.org/index.php/AAAI/article/view/29444"
+                        target="_blank" rel="noopener noreferrer">
+                        Optimal Transport with Cyclic Symmetry.
+                    </a>
+                </li>
+                <li>
+                    <strong>AAAI 2021</strong>
+                    <a href="https://ojs.aaai.org/index.php/AAAI/article/view/16497"
+                        target="_blank" rel="noopener noreferrer">
+                        Integrated Optimization of Bipartite Matching and Its Stochastic Behavior: New Formulation and
+                        Approximation Algorithm via Min-cost Flow Optimization.
+                    </a>
+                </li>
+            </ul>
+        </section>
         <div id="publication">
             <h2>
                 論文リスト

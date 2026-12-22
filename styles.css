@@ -14,10 +14,16 @@ div#introduction > h1 {
     margin-bottom: 40px;
   }
 
-div#contents{
+.navbar > .container-fluid,
+#introduction,
+#contents {
+    padding-inline: 20px;
+}
+
+#contents {
     color: #555;
-    margin-left: 20px;
     font-size: large;
+    overflow-wrap: anywhere;
 }
 
 #introduction .image_rounded{
@@ -29,6 +35,48 @@ div#contents{
     color: #555;
     font-size: large;
     text-align: center;
+}
+
+.research-summary,
+#research {
+    line-height: 1.65;
+}
+
+#research {
+    margin-top: 30px;
+}
+
+#research h3 {
+    margin-top: 1.5rem;
+}
+
+#research ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#research li {
+    display: grid;
+    gap: 0 1rem;
+    margin-bottom: 0.6rem;
+    line-height: 1.45;
+}
+
+#research strong {
+    font-size: 1rem;
+}
+
+@media (min-width: 768px) {
+    .navbar > .container-fluid,
+    #introduction,
+    #contents {
+        padding-inline: 36px;
+    }
+
+    #research li {
+        grid-template-columns: 9rem 1fr;
+        align-items: baseline;
+    }
 }
 
 #publication{
